@@ -1,0 +1,12 @@
+{
+  "name": "telegram-crypto-service",
+  "version": "1.0.0",
+  "description": "Servicio HTTP para cifrar/descifrar tokens AES-256-GCM para deep links de Telegram",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
